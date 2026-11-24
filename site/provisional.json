@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "lastCheck": "2026-11-16T23:23:05.149533+00:00",
+  "lastCheck": "2026-11-24T01:39:43.224665+00:00",
   "lastAddition": "2026-11-16T23:23:05.149533+00:00",
   "health": "partial",
   "checks": [
     {
       "source": "Amadeusz discovery feed",
       "url": "https://www.reddit.com/r/Amadeusz/new/.rss",
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "source": "KONAMI news discovery",
@@ -32,26 +33,26 @@
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6027",
-      "url": "https://www.konami.com/efootball/en/topic/news/6027",
+      "source": "https://www.konami.com/efootball/en/topic/news/6029",
+      "url": "https://www.konami.com/efootball/en/topic/news/6029",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6028",
-      "url": "https://www.konami.com/efootball/en/topic/news/6028",
+      "source": "https://www.konami.com/efootball/en/topic/news/6131",
+      "url": "https://www.konami.com/efootball/en/topic/news/6131",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6102",
-      "url": "https://www.konami.com/efootball/en/topic/news/6102",
+      "source": "https://www.konami.com/efootball/en/topic/news/6132",
+      "url": "https://www.konami.com/efootball/en/topic/news/6132",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6122",
-      "url": "https://www.konami.com/efootball/en/topic/news/6122",
+      "source": "https://www.konami.com/efootball/en/topic/news/6141",
+      "url": "https://www.konami.com/efootball/en/topic/news/6141",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
