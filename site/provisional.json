@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastCheck": "2026-11-24T01:39:43.224665+00:00",
+  "lastCheck": "2026-12-01T04:41:04.992298+00:00",
   "lastAddition": "2026-11-16T23:23:05.149533+00:00",
   "health": "partial",
   "checks": [
@@ -33,26 +33,26 @@
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6029",
-      "url": "https://www.konami.com/efootball/en/topic/news/6029",
+      "source": "https://www.konami.com/efootball/en/topic/news/6150",
+      "url": "https://www.konami.com/efootball/en/topic/news/6150",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6131",
-      "url": "https://www.konami.com/efootball/en/topic/news/6131",
+      "source": "https://www.konami.com/efootball/en/topic/news/6151",
+      "url": "https://www.konami.com/efootball/en/topic/news/6151",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6132",
-      "url": "https://www.konami.com/efootball/en/topic/news/6132",
+      "source": "https://www.konami.com/efootball/en/topic/news/6163",
+      "url": "https://www.konami.com/efootball/en/topic/news/6163",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
     {
-      "source": "https://www.konami.com/efootball/en/topic/news/6141",
-      "url": "https://www.konami.com/efootball/en/topic/news/6141",
+      "source": "https://www.konami.com/efootball/en/topic/news/6164",
+      "url": "https://www.konami.com/efootball/en/topic/news/6164",
       "ok": false,
       "error": "Source blocked or extraction incomplete"
     },
